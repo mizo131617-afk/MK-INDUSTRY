@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090910">
+  <meta name="description" content="MK-INDUSTRY — browse products and request school collection.">
+  <title>MK-INDUSTRY | School Shop</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">SCHOOL COLLECTION · CASH PAYMENT IN PERSON · NO ONLINE PAYMENTS</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="MK-INDUSTRY home">
+      <img src="assets/logo.svg" alt="" width="42" height="42">
+      <span>MK<span class="brand-accent">-</span>INDUSTRY</span>
+    </a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#memberships">Memberships</a>
+      <a href="#how-it-works">How it works</a>
+    </nav>
+    <div class="header-actions">
+      <label class="search-wrap">
+        <span aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products">
+      </label>
+      <button class="cart-button" id="openCart" aria-label="Open shopping cart">
+        <span aria-hidden="true">▢</span> Cart <b id="cartCount">0</b>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR SCHOOL SHOPPING EXPERIENCE</div>
+        <h1>Good finds.<br><span>Made simple.</span></h1>
+        <p>Discover school essentials and special picks. Choose what you want, send an order request, and arrange collection at school.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#shop">Explore products <span>↗</span></a>
+          <a class="text-link" href="#how-it-works">How ordering works <span>→</span></a>
+        </div>
+        <div class="hero-note"><span class="shield-icon">✓</span> No card details. No online payments. Cash at collection.</div>
+      </div>
+      <div class="hero-art" aria-label="Abstract purple and cyan glowing shapes">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="art-ring ring-one"></div><div class="art-ring ring-two"></div>
+        <div class="hero-card">
+          <div class="hero-card-top"><span>MK / SELECTION</span><span class="live-dot"></span></div>
+          <div class="hero-symbol">M<span>K</span></div>
+          <div class="hero-card-bottom"><strong>FIND YOUR NEXT PICK</strong><span>01 — 04</span></div>
+        </div>
+        <div class="float-tag tag-top">CURATED PICKS <b>✦</b></div>
+        <div class="float-tag tag-bottom"><span class="mini-dot"></span> SCHOOL COLLECTION</div>
+      </div>
+    </section>
+
+    <section class="trust-strip section-shell">
+      <div><span class="trust-icon">◈</span><span><b>Easy ordering</b><small>Simple cart and checkout</small></span></div>
+      <div><span class="trust-icon">⌁</span><span><b>Cash collection</b><small>Pay in person at school</small></span></div>
+      <div><span class="trust-icon">◇</span><span><b>Clear pricing</b><small>See totals before requesting</small></span></div>
+    </section>
+
+    <section class="shop-section section-shell" id="shop">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE CATALOGUE</div><h2>Shop the collection<span class="heading-period">.</span></h2><p>Explore available products and choose the option that suits you.</p></div>
+        <div class="catalogue-count"><span id="productCount">4</span> products</div>
+      </div>
+      <div class="category-row" id="categoryFilters" aria-label="Filter products">
+        <button class="filter-chip active" data-category="All">All products</button>
+        <button class="filter-chip" data-category="Essentials">Essentials</button>
+        <button class="filter-chip" data-category="Treats">Treats</button>
+        <button class="filter-chip" data-category="Access">Access requests</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="empty-state hidden" id="emptyState"><div>⌕</div><h3>No products found</h3><p>Try another search or category.</p></div>
+    </section>
+
+    <section class="membership-section" id="memberships">
+      <div class="section-shell membership-inner">
+        <div class="membership-copy"><div class="eyebrow">MORE VALUE, YOUR WAY</div><h2>Choose your<br><span>membership.</span></h2><p>Membership discounts apply to eligible products. Only one membership discount can be used per order.</p></div>
+        <div class="membership-cards">
+          <article class="member-card bronze"><div class="member-top"><span>01 / STARTER</span><span>✧</span></div><h3>Bronze</h3><div class="member-discount">5<small>%</small></div><p>off eligible products</p></article>
+          <article class="member-card silver"><div class="member-top"><span>02 / PLUS</span><span>✧</span></div><h3>Silver</h3><div class="member-discount">10<small>%</small></div><p>off eligible products</p></article>
+          <article class="member-card gold"><div class="member-top"><span>03 / PREMIUM</span><span>✧</span></div><h3>Gold</h3><div class="member-discount">20<small>%</small></div><p>off eligible products</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-section section-shell" id="how-it-works">
+      <div class="section-heading"><div><div class="eyebrow">SIMPLE FROM START TO FINISH</div><h2>How ordering works<span class="heading-period">.</span></h2></div></div>
+      <div class="steps-grid">
+        <article class="step"><span class="step-number">01</span><div class="step-icon">⌕</div><h3>Choose your products</h3><p>Browse the catalogue, select available options and add items to your cart.</p></article>
+        <article class="step"><span class="step-number">02</span><div class="step-icon">▤</div><h3>Send an order request</h3><p>Review your items and submit your details when online ordering is enabled.</p></article>
+        <article class="step"><span class="step-number">03</span><div class="step-icon">✓</div><h3>Collect and pay</h3><p>Wait for confirmation. Collection and cash payment are arranged in person at school.</p></article>
+      </div>
+      <div class="important-note"><span>ⓘ</span><p><b>Important:</b> An order request is not a confirmed order. Access-related products are subject to school authorization. Do not use any pass or access product unless the school has approved it.</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-shell footer-inner">
+      <div class="footer-brand"><a class="brand" href="#"><img src="assets/logo.svg" alt="" width="38" height="38"><span>MK<span class="brand-accent">-</span>INDUSTRY</span></a><p>A simple way to browse, request and collect.</p></div>
+      <div class="footer-links"><a href="#shop">Shop</a><a href="#memberships">Memberships</a><a href="#how-it-works">Order information</a><a href="mailto:">Contact</a></div>
+      <div class="footer-bottom"><span>© <span id="year"></span> MK-INDUSTRY. All rights reserved.</span><span>Cash collection only · No online payments</span></div>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-header"><div><div class="eyebrow">YOUR SELECTION</div><h2>Your cart</h2></div><button class="icon-button" id="closeCart" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"><div class="cart-empty"><span>▢</span><h3>Your cart is empty</h3><p>Add something you like and it will appear here.</p></div></div>
+    <div class="cart-footer">
+      <label class="membership-select-label" for="membershipSelect">Membership discount</label>
+      <select id="membershipSelect"><option value="0">No membership</option><option value="5">Bronze — 5% off</option><option value="10">Silver — 10% off</option><option value="20">Gold — 20% off</option></select>
+      <div class="total-line"><span>Subtotal</span><b id="cartSubtotal">AED 0.00</b></div>
+      <div class="total-line discount-line"><span>Membership discount</span><b id="cartDiscount">− AED 0.00</b></div>
+      <div class="total-line grand-total"><span>Estimated total</span><b id="cartTotal">AED 0.00</b></div>
+      <button class="button button-primary checkout-button" id="checkoutButton" disabled>Continue to checkout <span>→</span></button>
+      <p class="cash-note">Cash payment in person at school. No online payment is collected.</p>
+    </div>
+  </aside>
+
+  <dialog class="checkout-dialog" id="checkoutDialog">
+    <form method="dialog" class="dialog-content">
+      <button class="icon-button dialog-close" aria-label="Close">×</button>
+      <div class="eyebrow">ORDER REQUEST</div><h2>Almost there.</h2>
+      <p>The website's secure order service has not been connected yet. Your cart is a preview only; no order will be sent or stored.</p>
+      <div class="setup-alert"><span>⚙</span><div><b>Backend setup required</b><small>Next we'll connect Supabase and email notifications, then enable real checkout.</small></div></div>
+      <button class="button button-primary dialog-ok">Got it</button>
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
